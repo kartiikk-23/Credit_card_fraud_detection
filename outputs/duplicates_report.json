@@ -1,0 +1,7 @@
+{
+  "rows_before": 284807,
+  "duplicates_removed": 1081,
+  "fraud_duplicates_removed": 19,
+  "rows_after": 283726,
+  "frauds_after": 473
+}

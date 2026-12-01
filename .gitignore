@@ -1,0 +1,8 @@
+﻿data/*.csv
+scored_test.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+Untitled*.ipynb
